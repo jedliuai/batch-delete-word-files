@@ -101,7 +101,7 @@ python main.py
 
 ## 作者与相关项目
 
-由 [Jed Liu](https://github.com/jedliuai) 维护。作者持续构建实用的 Windows 文件整理、文档处理与自动化工具，例如 [批量发票重命名工具](https://github.com/jedliuai/batch-invoice-renamer) 和 [Windows 右键创建同名文件夹](https://github.com/jedliuai/windows-same-name-folder)。
+由 [Jed Liu](https://github.com/jedliuai) 维护。作者持续构建实用的 Windows 文件整理、文档处理与自动化工具，例如 [发票工作台](https://github.com/jedliuai/jed-invoice-desk) 和 [Windows 右键创建同名文件夹](https://github.com/jedliuai/windows-same-name-folder)。
 
 如果这个小工具确实帮你省下了重复操作，可以 Star 收藏，方便以后再次找到，也能帮助其他有同样需求的人发现它。
 
@@ -112,5 +112,5 @@ python main.py
 ---
 
 <!-- jedliuai-footer -->
-由 [Jed杰德](https://jedliuai.com/) 维护 · 用 AI 重构工作、生活与创作。<br />
-更多我用 AI 做的工具和教程：[jedliuai.com](https://jedliuai.com/)
+由 **[杰德Jed](https://jedliuai.com/)**（Jed Liu）维护 · 用 AI 重构工作、生活与创作。<br />
+[全部开源项目](https://jedliuai.com/open-source/) · [GitHub](https://github.com/jedliuai) · [YouTube](https://www.youtube.com/@jedliuai)
